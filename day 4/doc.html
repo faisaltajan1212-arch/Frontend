@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    *{
+      text-align: center;
+    }
+    .bulbimge{
+      height: 500px;
+      width: 500px;
+
+    }
+  </style>
+</head>
+<body>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG53RtuOI93_qsGI23WrlmMO2uvqjaFgEBRg&s" alt="bulb-on" class="bulbimge" id="1"> <br>
+  <button onclick="lighton()"> light on </button>
+  <button onclick="lightoff()">light off</button>
+  <script >
+    let a = document.getElementById("1");
+      function lighton() {
+       a.src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG53RtuOI93_qsGI23WrlmMO2uvqjaFgEBRg&s";
+      } 
+
+      function lightoff() {
+        a.src="https://tekled.co.uk/cdn/shop/articles/What_is_a_Conventional_Light-775007.jpg?v=1680528977";
+      }
+
+  </script>
+</body>
+</html>
+    
